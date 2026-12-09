@@ -1,0 +1,7 @@
+@baseURL = http://127.0.0.1:8000
+
+### HEALTH CHECK
+GET {{baseURL}}/health
+
+### GET CUSTOMERS
+GET {{baseURL}}/api/customers
